@@ -16,7 +16,7 @@ An unofficial **Minecraft 26.1.x (NeoForge)** port of [Krash220/CrosshairBobbing
 - Updated client attack/block-break hooks (`Entity#hurtOrSimulate`, `MultiPlayerGameMode#destroyBlock`) and `IConfigScreenFactory` config screen.
 
 ## Installation / 安装方法
-1. Download the `.jar` file from [Releases](https://github.com/Inphenics/CrosshairBobbingMod-NeoForge-26.1/releases).
+1. Download the `.jar` file from [Releases](https://github.com/asutoroko/CrosshairBobbingMod_NeoForge_26.1/releases).
 2. Drop it into your Minecraft `mods` folder.
 
 ## Build from Source / 从源码编译
@@ -30,5 +30,5 @@ The built JAR will be placed in `build/libs/`.
 
 ## License & Credits / 协议与致谢
 - Original mod & author: [Krash220/CrosshairBobbingMod](https://github.com/Krash220/CrosshairBobbingMod)
-- 26.1 NeoForge port maintained by: [Inphenics](https://github.com/Inphenics)
+- 26.1 NeoForge port maintained by: [asutoroko](https://github.com/asutoroko)
 - Licensed under **GNU General Public License v3.0 (GPL-3.0)** — see [LICENSE](LICENSE).
