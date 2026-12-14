@@ -1,0 +1,31 @@
+license="${mod_license}"
+issueTrackerURL="https://github.com/Inphenics/CrosshairBobbingMod-NeoForge-26.1/issues"
+
+[[mods]]
+modId="${mod_id}"
+version="${mod_version}"
+displayName="${mod_name}"
+displayURL="https://github.com/Inphenics/CrosshairBobbingMod-NeoForge-26.1"
+credits="Original mod by Krash220 (https://github.com/Krash220/CrosshairBobbingMod)"
+authors="Krash220, Inphenics"
+description='''
+Make the crosshair follow view bobbing.
+Unofficial NeoForge 26.1 port of Krash220/CrosshairBobbingMod.
+'''
+
+[[mixins]]
+config="${mod_id}.mixins.json"
+
+[[dependencies.${mod_id}]]
+    modId="neoforge"
+    type="required"
+    versionRange="${neo_version_range}"
+    ordering="NONE"
+    side="CLIENT"
+
+[[dependencies.${mod_id}]]
+    modId="minecraft"
+    type="required"
+    versionRange="${minecraft_version_range}"
+    ordering="NONE"
+    side="CLIENT"

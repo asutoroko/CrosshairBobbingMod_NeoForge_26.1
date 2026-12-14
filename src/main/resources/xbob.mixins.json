@@ -1,0 +1,18 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "krash220.xbob.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "CameraAccessor",
+    "EntityAccessor",
+    "EntityMixin",
+    "GameRendererAccessor",
+    "ItemInHandRendererAccessor",
+    "LivingEntityAccessor",
+    "MultiPlayerGameModeMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
